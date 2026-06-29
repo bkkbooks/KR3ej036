@@ -1,0 +1,2021 @@
+canonical_identifier: bkk:krp/KR3ej036/jc/v1
+canonical_location: https://kanripo.org/bkk/KR3ej036/jc/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 幼科匯訣直解
+  identifiers:
+    krp: KR3ej036
+  tags:
+    kr-categories: KR3ej
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ej036.xml
+  edition:
+    short: jc
+assets:
+  parts:
+  - {seq: 1, filename: KR3ej036_001-jc.yaml, hash: 'sha256:7a77b4eea87e7201dba0c5819c7d7490a7b032f31c390c66c9b6a3198018273a'}
+  - {seq: 2, filename: KR3ej036_002-jc.yaml, hash: 'sha256:5642c98e395b6da0eb157f51844f4204fda244542bd3dfc17b1cb832722c2308'}
+  - {seq: 3, filename: KR3ej036_003-jc.yaml, hash: 'sha256:ff393352c45e6533f455e3b18fd3bf165a34c52d322f73f2eb3138a43455c7bf'}
+  - {seq: 4, filename: KR3ej036_004-jc.yaml, hash: 'sha256:7dda0665ab08f2bde7d2ff4cd9d9dc6a1a5247d3357f8aaf38f5c09821634b0d'}
+  - {seq: 5, filename: KR3ej036_005-jc.yaml, hash: 'sha256:516cbf600dfd3b7bbc3a6c3dd10b10c86edbb33445f57740f8a1c1a310e70550'}
+  - {seq: 6, filename: KR3ej036_006-jc.yaml, hash: 'sha256:ddda769a6e8bf2d4f0fb597c1371cb126d471f63bf895ae8c0f57deb7c985c5f'}
+  - {seq: 7, filename: KR3ej036_007-jc.yaml, hash: 'sha256:d8ab44e2ce965c924c23ea071b6f3bc82298ee11d260518c7809460d72bc64cf'}
+  - {seq: 8, filename: KR3ej036_008-jc.yaml, hash: 'sha256:e7a68758fa8d5794c1e64236e24a5867e18f8be376f3570c8ad94938c5e5180f'}
+  - {seq: 9, filename: KR3ej036_009-jc.yaml, hash: 'sha256:ff3477f2a60e6c7e837be669fd52829783fdf171e6bcf3889ce23deeec88df1a'}
+  - {seq: 10, filename: KR3ej036_010-jc.yaml, hash: 'sha256:ec1f8a0ab04778ff3adf0008b05cbcb27346c7422dc16557027c0f9b308e3a45'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR3ej036_001-jc.markers.yaml, hash: 'sha256:d450f44fd28b2f9e581243d3fc6b9109cf2a12b056e703bb73e8ffe3e375abd6'}
+  - {seq: 2, role: markers, filename: assets/KR3ej036_002-jc.markers.yaml, hash: 'sha256:71390ef2d517ca54102436e40c8de146ac6731a24df4e7e9a66c28bd6df2bb0f'}
+  - {seq: 3, role: markers, filename: assets/KR3ej036_003-jc.markers.yaml, hash: 'sha256:0391449a5f7fe0e13d3c712fb857a405bea7dc5f249652680772e8d2c1e91a06'}
+  - {seq: 4, role: markers, filename: assets/KR3ej036_004-jc.markers.yaml, hash: 'sha256:50d7741828c07aa17b90f32ffdf27f2143a6f0a6ad4bf577ff3e3fd117f30205'}
+  - {seq: 5, role: markers, filename: assets/KR3ej036_005-jc.markers.yaml, hash: 'sha256:b81a18e1613af98599e61adc12837da7b97d3964639148f9284f9a26a4f8a4a7'}
+  - {seq: 6, role: markers, filename: assets/KR3ej036_006-jc.markers.yaml, hash: 'sha256:0cd0a24fae523ab13e48cb2484883a1bb522fd1ca20bd23ab2c807a9f77f4372'}
+  - {seq: 7, role: markers, filename: assets/KR3ej036_007-jc.markers.yaml, hash: 'sha256:46c4b6aa126e3ab98658d096819e5dbc661b0097b3db19faffad94c30b11ce77'}
+  - {seq: 8, role: markers, filename: assets/KR3ej036_008-jc.markers.yaml, hash: 'sha256:1656f2505e2b2548f28b501cb313acefe38d37f85fe6137905317f3ff7410950'}
+  - {seq: 9, role: markers, filename: assets/KR3ej036_009-jc.markers.yaml, hash: 'sha256:7069120b0ce4b86a06d67eff0e80f7e7b9cd6af77f6be2cfc7e42c4fc86143a9'}
+  - {seq: 10, role: markers, filename: assets/KR3ej036_010-jc.markers.yaml, hash: 'sha256:85e824bd761ce94199dd9077ed190d37747876b0fe9adf03e8ee922e3ebd75b4'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR3ej036_jc_NaN-d2.h1s1
+    span:
+    - body
+    - 0
+    - 7255
+  label: 首卷
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ej036_jc_NaN-d2d2
+    span:
+    - body
+    - 2
+    - 160
+  label: 初誕附保嬰經驗方法
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej036_jc_NaN-d2d3
+    span:
+    - body
+    - 160
+    - 531
+  label: 初生不能發聲經驗良法
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej036_jc_NaN-d2d4
+    span:
+    - body
+    - 531
+    - 903
+  label: 斷臍良法
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej036_jc_NaN-d2d5
+    span:
+    - body
+    - 903
+    - 1065
+  label: 裹臍法
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej036_jc_NaN-d2d6
+    span:
+    - body
+    - 1065
+    - 1283
+  label: 浴兒方
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej036_jc_NaN-d2d7
+    span:
+    - body
+    - 1283
+    - 1509
+  label: 乳兒方
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej036_jc_NaN-d2d8
+    span:
+    - body
+    - 1509
+    - 1626
+  label: 哺兒方
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej036_jc_NaN-d2d9
+    span:
+    - body
+    - 1626
+    - 1970
+  label: 護養兒方
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej036_jc_NaN-d2d10
+    span:
+    - body
+    - 1970
+    - 3183
+  label: 噤風撮口臍風附治米碎白臘黃臘風
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej036_jc_NaN-d2d11
+    span:
+    - body
+    - 3183
+    - 3867
+  label: 重舌木舌鵝口滿口生粒風
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej036_jc_NaN-d2d12
+    span:
+    - body
+    - 3867
+    - 4274
+  label: 夜啼
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej036_jc_NaN-d2d13
+    span:
+    - body
+    - 4274
+    - 5290
+  label: 面部辨症要訣
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej036_jc_NaN-d2d14
+    span:
+    - body
+    - 5290
+    - 5624
+  label: 推拿燈燋法度
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej036_jc_NaN-d2d15
+    span:
+    - body
+    - 5624
+    - 6451
+  label: 小兒諸症用燈火穴法
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ej036_jc_NaN-d2d16
+    span:
+    - body
+    - 6451
+    - 7255
+  label: 掌面推法捷徑須知歌
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ej036_jc_001-d3.h1s1
+    span:
+    - body
+    - 0
+    - 4865
+  label: 卷之一
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3ej036_jc_001-d3d2
+    span:
+    - body
+    - 3
+    - 1195
+  label: 小兒病原論
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ej036_jc_001-d3d3
+    span:
+    - body
+    - 1195
+    - 2163
+  label: 辯蒸變論
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ej036_jc_001-d3d4
+    span:
+    - body
+    - 2163
+    - 3045
+  label: 急驚
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ej036_jc_001-d3d5
+    span:
+    - body
+    - 3045
+    - 3756
+  label: 慢驚
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ej036_jc_001-d3d6
+    span:
+    - body
+    - 3756
+    - 4446
+  label: 慢脾風
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ej036_jc_001-d3d7
+    span:
+    - body
+    - 4446
+    - 4865
+  label: 癇症
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ej036_jc_002-d4.h1s1
+    span:
+    - body
+    - 0
+    - 2991
+  label: 卷之二
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3ej036_jc_002-d4d2
+    span:
+    - body
+    - 3
+    - 269
+  label: 傷寒發熱並夾驚
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ej036_jc_002-d4d3
+    span:
+    - body
+    - 269
+    - 515
+  label: 傷寒咳嗽傷風
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ej036_jc_002-d4d4
+    span:
+    - body
+    - 515
+    - 596
+  label: 哮吼
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ej036_jc_002-d4d5
+    span:
+    - body
+    - 596
+    - 810
+  label: 喘急
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ej036_jc_002-d4d6
+    span:
+    - body
+    - 810
+    - 1170
+  label: 喉痹腮腫
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ej036_jc_002-d4d7
+    span:
+    - body
+    - 1170
+    - 1337
+  label: 五軟
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ej036_jc_002-d4d8
+    span:
+    - body
+    - 1337
+    - 1441
+  label: 五硬
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ej036_jc_002-d4d9
+    span:
+    - body
+    - 1441
+    - 1533
+  label: 龜胸
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ej036_jc_002-d4d10
+    span:
+    - body
+    - 1533
+    - 1628
+  label: 龜背
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ej036_jc_002-d4d11
+    span:
+    - body
+    - 1628
+    - 1670
+  label: 解顱
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ej036_jc_002-d4d12
+    span:
+    - body
+    - 1670
+    - 1740
+  label: 囟陷
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ej036_jc_002-d4d13
+    span:
+    - body
+    - 1740
+    - 1800
+  label: 囟填
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ej036_jc_002-d4d14
+    span:
+    - body
+    - 1800
+    - 1945
+  label: 鶴膝風
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ej036_jc_002-d4d15
+    span:
+    - body
+    - 1945
+    - 2005
+  label: 痛風
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ej036_jc_002-d4d16
+    span:
+    - body
+    - 2005
+    - 2131
+  label: 盤腸氣
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ej036_jc_002-d4d17
+    span:
+    - body
+    - 2131
+    - 2991
+  label: 五疳門
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ej036_jc_003-d5.h1s1
+    span:
+    - body
+    - 0
+    - 5759
+  label: 卷之三
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR3ej036_jc_003-d5d2
+    span:
+    - body
+    - 3
+    - 309
+  label: 臘莉頭
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ej036_jc_003-d5d3
+    span:
+    - body
+    - 309
+    - 679
+  label: 五般聤耳門
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ej036_jc_003-d5d4
+    span:
+    - body
+    - 679
+    - 780
+  label: 語遲門
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ej036_jc_003-d5d5
+    span:
+    - body
+    - 780
+    - 859
+  label: 齒遲門
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ej036_jc_003-d5d6
+    span:
+    - body
+    - 859
+    - 968
+  label: 行遲門
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ej036_jc_003-d5d7
+    span:
+    - body
+    - 968
+    - 1199
+  label: 滯頤門
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ej036_jc_003-d5d8
+    span:
+    - body
+    - 1199
+    - 1475
+  label: 諸熱症
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ej036_jc_003-d5d9
+    span:
+    - body
+    - 1475
+    - 1845
+  label: 蛔蟲門
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ej036_jc_003-d5d10
+    span:
+    - body
+    - 1845
+    - 2739
+  label: 腹中有癖
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ej036_jc_003-d5d11
+    span:
+    - body
+    - 2739
+    - 3126
+  label: 痞結
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ej036_jc_003-d5d12
+    span:
+    - body
+    - 3126
+    - 3646
+  label: 積痛
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ej036_jc_003-d5d13
+    span:
+    - body
+    - 3646
+    - 4614
+  label: 積滯
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ej036_jc_003-d5d14
+    span:
+    - body
+    - 4614
+    - 5254
+  label: 腹脹
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ej036_jc_003-d5d15
+    span:
+    - body
+    - 5254
+    - 5759
+  label: 腹痛
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ej036_jc_004-d6.h1s1
+    span:
+    - body
+    - 0
+    - 4088
+  label: 卷之四
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR3ej036_jc_004-d6d2
+    span:
+    - body
+    - 3
+    - 891
+  label: 吐
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ej036_jc_004-d6d3
+    span:
+    - body
+    - 891
+    - 1380
+  label: 泄瀉
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ej036_jc_004-d6d4
+    span:
+    - body
+    - 1380
+    - 1728
+  label: 霍亂吐瀉
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ej036_jc_004-d6d5
+    span:
+    - body
+    - 1728
+    - 2562
+  label: 瘧症
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ej036_jc_004-d6d6
+    span:
+    - body
+    - 2562
+    - 3312
+  label: 痢疾
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ej036_jc_004-d6d7
+    span:
+    - body
+    - 3312
+    - 3624
+  label: 脫肛
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ej036_jc_004-d6d8
+    span:
+    - body
+    - 3624
+    - 4088
+  label: 便血臟毒
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ej036_jc_005-d7.h1s1
+    span:
+    - body
+    - 0
+    - 4541
+  label: 卷之五
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR3ej036_jc_005-d7d2
+    span:
+    - body
+    - 3
+    - 389
+  label: 大便不通
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ej036_jc_005-d7d3
+    span:
+    - body
+    - 389
+    - 794
+  label: 小便不通
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ej036_jc_005-d7d4
+    span:
+    - body
+    - 794
+    - 1101
+  label: 大小便不通
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ej036_jc_005-d7d5
+    span:
+    - body
+    - 1101
+    - 1683
+  label: 五淋
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ej036_jc_005-d7d6
+    span:
+    - body
+    - 1683
+    - 1875
+  label: 遺尿
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ej036_jc_005-d7d7
+    span:
+    - body
+    - 1875
+    - 2175
+  label: 尿如米泔
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ej036_jc_005-d7d8
+    span:
+    - body
+    - 2175
+    - 2962
+  label: 癰毒腫癤
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ej036_jc_005-d7d9
+    span:
+    - body
+    - 2962
+    - 3312
+  label: 惡核瘰癧
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ej036_jc_005-d7d10
+    span:
+    - body
+    - 3312
+    - 3793
+  label: 瘡癬
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ej036_jc_005-d7d11
+    span:
+    - body
+    - 3793
+    - 3827
+  label: 折傷
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ej036_jc_005-d7d12
+    span:
+    - body
+    - 3827
+    - 3855
+  label: 金瘡
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ej036_jc_005-d7d13
+    span:
+    - body
+    - 3855
+    - 3894
+  label: 破傷風
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ej036_jc_005-d7d14
+    span:
+    - body
+    - 3894
+    - 3995
+  label: 湯火傷
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ej036_jc_005-d7d15
+    span:
+    - body
+    - 3995
+    - 4164
+  label: 癲狗傷
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ej036_jc_005-d7d16
+    span:
+    - body
+    - 4164
+    - 4292
+  label: 諸骨鯁
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ej036_jc_005-d7d17
+    span:
+    - body
+    - 4292
+    - 4343
+  label: 誤吞銅鉛金銀等物不能化者
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ej036_jc_005-d7d18
+    span:
+    - body
+    - 4343
+    - 4405
+  label: 誤吞田螺鯁喉不下死在須臾者
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ej036_jc_005-d7d19
+    span:
+    - body
+    - 4405
+    - 4437
+  label: 治物入眼中
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ej036_jc_005-d7d20
+    span:
+    - body
+    - 4437
+    - 4517
+  label: 百蟲入耳
+  type: section
+  level: 2
+- ref:
+    seq: 6
+    marker_id: KR3ej036_jc_005-d7d21
+    span:
+    - body
+    - 4517
+    - 4541
+  label: 黃豆入耳
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3ej036_jc_006-d8.h1s1
+    span:
+    - body
+    - 0
+    - 3638
+  label: 卷之六
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR3ej036_jc_006-d8d2
+    span:
+    - body
+    - 3
+    - 359
+  label: 五臟六腑所屬
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3ej036_jc_006-d8d3
+    span:
+    - body
+    - 359
+    - 464
+  label: 頭面部位吉凶歌
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3ej036_jc_006-d8d4
+    span:
+    - body
+    - 464
+    - 471
+  label: 頭面部位吉凶圖
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3ej036_jc_006-d8d5
+    span:
+    - body
+    - 471
+    - 532
+  label: 痘輕勿藥歌
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3ej036_jc_006-d8d6
+    span:
+    - body
+    - 532
+    - 594
+  label: 痘險貴預防歌
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3ej036_jc_006-d8d7
+    span:
+    - body
+    - 594
+    - 711
+  label: 痘逆形症歌
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3ej036_jc_006-d8d8
+    span:
+    - body
+    - 711
+    - 1305
+  label: 痘疹辨疑賦
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3ej036_jc_006-d8d9
+    span:
+    - body
+    - 1305
+    - 1782
+  label: 治痘用藥權宜
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3ej036_jc_006-d8d10
+    span:
+    - body
+    - 1782
+    - 2026
+  label: 用藥法象
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3ej036_jc_006-d8d11
+    span:
+    - body
+    - 2026
+    - 3638
+  label: 治痘合用藥性
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3ej036_jc_007-d9.h1s1
+    span:
+    - body
+    - 0
+    - 5831
+  label: 卷之七
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR3ej036_jc_007-d9d2
+    span:
+    - body
+    - 3
+    - 183
+  label: 痘瘡胎受感發形狀
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3ej036_jc_007-d9d3
+    span:
+    - body
+    - 183
+    - 416
+  label: 痘瘡四臟見症形狀各異發熱應時
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3ej036_jc_007-d9d4
+    span:
+    - body
+    - 416
+    - 747
+  label: 禁忌俗例
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3ej036_jc_007-d9d5
+    span:
+    - body
+    - 747
+    - 1385
+  label: 用藥宜忌察色進止神機
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3ej036_jc_007-d9d6
+    span:
+    - body
+    - 1385
+    - 1924
+  label: 痘有限期治宜變通
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3ej036_jc_007-d9d7
+    span:
+    - body
+    - 1924
+    - 2201
+  label: 視痘形勢顏色輕重論
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3ej036_jc_007-d9d8
+    span:
+    - body
+    - 2201
+    - 2542
+  label: 痘分氣血虛實論
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3ej036_jc_007-d9d9
+    span:
+    - body
+    - 2542
+    - 2801
+  label: 痘分表裡虛實論
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3ej036_jc_007-d9d10
+    span:
+    - body
+    - 2801
+    - 3012
+  label: 驚搐分前後主治
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3ej036_jc_007-d9d11
+    span:
+    - body
+    - 3012
+    - 3215
+  label: 寒戰咬牙分前後主治
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3ej036_jc_007-d9d12
+    span:
+    - body
+    - 3215
+    - 3412
+  label: 灰白癢塌分前後主治
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3ej036_jc_007-d9d13
+    span:
+    - body
+    - 3412
+    - 3759
+  label: 痘中作瀉便蟲虛實
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3ej036_jc_007-d9d14
+    span:
+    - body
+    - 3759
+    - 4029
+  label: 痘症不可妄表妄下
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3ej036_jc_007-d9d15
+    span:
+    - body
+    - 4029
+    - 4122
+  label: 痘中咳嗽
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3ej036_jc_007-d9d16
+    span:
+    - body
+    - 4122
+    - 4324
+  label: 痘中夾熱夾疹夾丹
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3ej036_jc_007-d9d17
+    span:
+    - body
+    - 4324
+    - 4673
+  label: 音啞嘔噦錯喉嗆水
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3ej036_jc_007-d9d18
+    span:
+    - body
+    - 4673
+    - 4808
+  label: 不食
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3ej036_jc_007-d9d19
+    span:
+    - body
+    - 4808
+    - 5031
+  label: 氣泡水泡血泡
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3ej036_jc_007-d9d20
+    span:
+    - body
+    - 5031
+    - 5206
+  label: 諸竅出血吉凶
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3ej036_jc_007-d9d21
+    span:
+    - body
+    - 5206
+    - 5327
+  label: 小便短澀
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3ej036_jc_007-d9d22
+    span:
+    - body
+    - 5327
+    - 5468
+  label: 大便秘結
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3ej036_jc_007-d9d23
+    span:
+    - body
+    - 5468
+    - 5655
+  label: 口乾作渴
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3ej036_jc_007-d9d24
+    span:
+    - body
+    - 5655
+    - 5831
+  label: 煩躁啼叫
+  type: section
+  level: 2
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.h1s1
+    span:
+    - body
+    - 0
+    - 10420
+  label: 卷之八
+  type: section
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10d2
+    span:
+    - body
+    - 3
+    - 1573
+  label: 痘瘡發熱至見點證治無論日數
+  type: section
+  level: 2
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10d3
+    span:
+    - body
+    - 1573
+    - 4122
+  label: 出齊起長至含漿症治
+  type: section
+  level: 2
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d3d12
+    span:
+    - body
+    - 1775
+    - 1887
+  label: 瀉痢
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d3d13
+    span:
+    - body
+    - 1887
+    - 1925
+  label: 瀉青白色
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d3d14
+    span:
+    - body
+    - 1925
+    - 2180
+  label: 吐酸口臭唇腫
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d3d15
+    span:
+    - body
+    - 2180
+    - 2212
+  label: 咽喉痛
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d3d16
+    span:
+    - body
+    - 2212
+    - 2240
+  label: 聲啞
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d3d17
+    span:
+    - body
+    - 2240
+    - 2358
+  label: 聲音細小
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d3d18
+    span:
+    - body
+    - 2358
+    - 2606
+  label: 看痘分地腳顆粒吉凶
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d3d19
+    span:
+    - body
+    - 2606
+    - 2728
+  label: 發斑痘縫中空地處爆出血點
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d3d20
+    span:
+    - body
+    - 2728
+    - 2823
+  label: 兩頰不起
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d3d21
+    span:
+    - body
+    - 2823
+    - 2966
+  label: 頭面腫早
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d3d22
+    span:
+    - body
+    - 2966
+    - 3186
+  label: 頭面腫遲
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d3d23
+    span:
+    - body
+    - 3186
+    - 3270
+  label: 扁塌
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d3d24
+    span:
+    - body
+    - 3270
+    - 3328
+  label: 陷頂痘
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d3d25
+    span:
+    - body
+    - 3328
+    - 3557
+  label: 黑陷痘
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d3d26
+    span:
+    - body
+    - 3557
+    - 3593
+  label: 蠟嘴
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d3d27
+    span:
+    - body
+    - 3593
+    - 3713
+  label: 錫面
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d3d28
+    span:
+    - body
+    - 3713
+    - 3769
+  label: 矇頭
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d3d29
+    span:
+    - body
+    - 3769
+    - 3826
+  label: 鎖項
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d3d30
+    span:
+    - body
+    - 3826
+    - 3954
+  label: 痘疔賊痘
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d3d31
+    span:
+    - body
+    - 3954
+    - 4122
+  label: 諸異痘
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10d4
+    span:
+    - body
+    - 4122
+    - 5866
+  label: 含漿至漿足證治行漿七八九日間也
+  type: section
+  level: 2
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d4d2
+    span:
+    - body
+    - 4137
+    - 4220
+  label: 痘至養漿之日
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d4d3
+    span:
+    - body
+    - 4220
+    - 4257
+  label: 痘輕變重者
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d4d4
+    span:
+    - body
+    - 4257
+    - 4394
+  label: 漿時變症
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d4d5
+    span:
+    - body
+    - 4394
+    - 4532
+  label: 復發熱
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d4d6
+    span:
+    - body
+    - 4532
+    - 4800
+  label: 不封眼
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d4d7
+    span:
+    - body
+    - 4800
+    - 4899
+  label: 空倉痘
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d4d8
+    span:
+    - body
+    - 4899
+    - 4949
+  label: 平塌
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d4d9
+    span:
+    - body
+    - 4949
+    - 5085
+  label: 灰白
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d4d10
+    span:
+    - body
+    - 5085
+    - 5249
+  label: 錯喉嗆水
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d4d11
+    span:
+    - body
+    - 5249
+    - 5367
+  label: 額痘易破
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d4d12
+    span:
+    - body
+    - 5367
+    - 5474
+  label: 抓破正面
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d4d13
+    span:
+    - body
+    - 5474
+    - 5562
+  label: 吐瀉
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d4d14
+    span:
+    - body
+    - 5562
+    - 5696
+  label: 寒戰咬牙
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d4d15
+    span:
+    - body
+    - 5696
+    - 5776
+  label: 腹痛腸鳴
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d4d16
+    span:
+    - body
+    - 5776
+    - 5866
+  label: 生痰脹喘
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10d5
+    span:
+    - body
+    - 5866
+    - 7600
+  label: 漿足至靨症治漿足循序結痂十一二日間也
+  type: section
+  level: 2
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d5d4
+    span:
+    - body
+    - 5989
+    - 6097
+  label: 額上先收不宜
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d5d5
+    span:
+    - body
+    - 6097
+    - 6231
+  label: 靨遲靨早
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d5d6
+    span:
+    - body
+    - 6231
+    - 6471
+  label: 當靨不靨
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d5d7
+    span:
+    - body
+    - 6471
+    - 6710
+  label: 靨時腐爛
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d5d8
+    span:
+    - body
+    - 6710
+    - 6861
+  label: 倒靨
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d5d9
+    span:
+    - body
+    - 6861
+    - 6966
+  label: 靨時發熱
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d5d10
+    span:
+    - body
+    - 6966
+    - 7118
+  label: 火合痘
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d5d11
+    span:
+    - body
+    - 7118
+    - 7210
+  label: 靨時泄瀉
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d5d12
+    span:
+    - body
+    - 7210
+    - 7384
+  label: 靨時昏睡譫語
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d5d13
+    span:
+    - body
+    - 7384
+    - 7462
+  label: 戀靨
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d5d14
+    span:
+    - body
+    - 7462
+    - 7507
+  label: 痂忌剝傷
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d5d15
+    span:
+    - body
+    - 7507
+    - 7600
+  label: 面瘡浸淫防損目
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10d6
+    span:
+    - body
+    - 7600
+    - 9886
+  label: 落痂痘後證治
+  type: section
+  level: 2
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d6d2
+    span:
+    - body
+    - 7606
+    - 7788
+  label: 驗疤痕
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d6d3
+    span:
+    - body
+    - 7788
+    - 8055
+  label: 痘毒
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d6d4
+    span:
+    - body
+    - 8055
+    - 8180
+  label: 痘後損目
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d6d5
+    span:
+    - body
+    - 8180
+    - 8449
+  label: 痘瘡入眼
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d6d6
+    span:
+    - body
+    - 8449
+    - 8532
+  label: 痘後吐蛔
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d6d7
+    span:
+    - body
+    - 8532
+    - 8709
+  label: 痘後便膿血
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d6d8
+    span:
+    - body
+    - 8709
+    - 8931
+  label: 痘後作痢
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d6d9
+    span:
+    - body
+    - 8931
+    - 9242
+  label: 痘後熱不已
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10.d6d10
+    span:
+    - body
+    - 9242
+    - 9886
+  label: 急慢驚風
+  type: section
+  level: 3
+- ref:
+    seq: 9
+    marker_id: KR3ej036_jc_008-d10d7
+    span:
+    - body
+    - 9886
+    - 10420
+  label: 女子出痘症治
+  type: section
+  level: 2
+- ref:
+    seq: 10
+    marker_id: KR3ej036_jc_009-d11.h1s1
+    span:
+    - body
+    - 0
+    - 4346
+  label: 卷之九
+  type: section
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR3ej036_jc_009-d11d2
+    span:
+    - body
+    - 3
+    - 1744
+  label: 麻疹骨髓賦
+  type: section
+  level: 2
+- ref:
+    seq: 10
+    marker_id: KR3ej036_jc_009-d11d3
+    span:
+    - body
+    - 1744
+    - 1887
+  label: 麻疹子俗呼麻子第一
+  type: section
+  level: 2
+- ref:
+    seq: 10
+    marker_id: KR3ej036_jc_009-d11d4
+    span:
+    - body
+    - 1887
+    - 2177
+  label: 冬天多發斑疹治療須明歲氣及人虛實第二
+  type: section
+  level: 2
+- ref:
+    seq: 10
+    marker_id: KR3ej036_jc_009-d11d5
+    span:
+    - body
+    - 2177
+    - 2458
+  label: 麻疹初期鬚髮散第三
+  type: section
+  level: 2
+- ref:
+    seq: 10
+    marker_id: KR3ej036_jc_009-d11d6
+    span:
+    - body
+    - 2458
+    - 2638
+  label: 疹過期不出第四
+  type: section
+  level: 2
+- ref:
+    seq: 10
+    marker_id: KR3ej036_jc_009-d11d7
+    span:
+    - body
+    - 2638
+    - 2815
+  label: 疹發熱自汗衄血第五
+  type: section
+  level: 2
+- ref:
+    seq: 10
+    marker_id: KR3ej036_jc_009-d11d8
+    span:
+    - body
+    - 2815
+    - 3003
+  label: 疹發熱吐利滯下第六
+  type: section
+  level: 2
+- ref:
+    seq: 10
+    marker_id: KR3ej036_jc_009-d11d9
+    span:
+    - body
+    - 3003
+    - 3145
+  label: 咽喉腫痛第七
+  type: section
+  level: 2
+- ref:
+    seq: 10
+    marker_id: KR3ej036_jc_009-d11d10
+    span:
+    - body
+    - 3145
+    - 3403
+  label: 發熱作渴咳嗽第八
+  type: section
+  level: 2
+- ref:
+    seq: 10
+    marker_id: KR3ej036_jc_009-d11d11
+    span:
+    - body
+    - 3403
+    - 3596
+  label: 疹出錦紋及白斑黑斑第九
+  type: section
+  level: 2
+- ref:
+    seq: 10
+    marker_id: KR3ej036_jc_009-d11d12
+    span:
+    - body
+    - 3596
+    - 3839
+  label: 疹出至三四日不收第十
+  type: section
+  level: 2
+- ref:
+    seq: 10
+    marker_id: KR3ej036_jc_009-d11d13
+    span:
+    - body
+    - 3839
+    - 3978
+  label: 疹初出解散並癘氣調染第十一
+  type: section
+  level: 2
+- ref:
+    seq: 10
+    marker_id: KR3ej036_jc_009-d11d14
+    span:
+    - body
+    - 3978
+    - 4148
+  label: 疹後餘邪發熱疳瘵第十二
+  type: section
+  level: 2
+- ref:
+    seq: 10
+    marker_id: KR3ej036_jc_009-d11d15
+    span:
+    - body
+    - 4148
+    - 4311
+  label: 疹後壯熱煩躁搐掣第十三
+  type: section
+  level: 2
+- ref:
+    seq: 10
+    marker_id: KR3ej036_jc_009-d11d16
+    span:
+    - body
+    - 4311
+    - 4346
+  label: 疹後牙疳第十四
+  type: section
+  level: 2
+hash: sha256:174c9bf7a6d0f9dc031a4e931eedb88d9528478a1d92536bbf983a3e0f47e96c
